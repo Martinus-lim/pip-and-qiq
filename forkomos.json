@@ -1,0 +1,10 @@
+{
+  "device": "pc",
+  "genres": ["puzzle", "platformer"],
+  "orientation": "any",
+  "multiplayer": false,
+  "summary": "First release: 12 mirror puzzles where your reflection moves the opposite way, with ropes, springs, plates and upgrades",
+  "description": "A comic fantasy puzzle platformer split by a magic mirror. Pip walks the real world while the reflection Qiq mirrors every move in reverse. Use walls, grappling ropes, mushroom springs, crumbling bridges and pressure plates to bring both twins to their doors at the same time. 12 stages in 3 worlds, combos and upgrade picks. All graphics, fonts and sounds are made in code.",
+  "serveDir": "/game",
+  "requestedAt": "2026-12-11T17:48:19Z"
+}
